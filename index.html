@@ -14,7 +14,7 @@
     <meta property="og:description" content="Cuide da sua saúde mental e conquiste uma vida mais leve." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="assets/images/hero.jpg" />
-    <meta name="theme-color" content="#556050" />
+    <meta name="theme-color" content="#5F8F6E" />
 
     <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
 
@@ -108,97 +108,79 @@
       <!-- ============================================= -->
       <!-- HERO / HOME -->
       <!-- ============================================= -->
-      <section class="hero" id="inicio">
-        <!-- Folhagem decorativa no canto -->
-        <svg class="hero__leaves" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-          <path d="M10 150C60 120 100 80 150 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          <path d="M40 132C30 110 34 92 52 80C58 100 54 118 40 132Z" fill="currentColor" />
-          <path d="M66 112C50 98 48 78 62 62C74 80 76 98 66 112Z" fill="currentColor" />
-          <path d="M92 88C78 70 80 50 98 38C106 58 104 76 92 88Z" fill="currentColor" />
-          <path d="M48 138C70 146 90 140 102 122C80 116 62 122 48 138Z" fill="currentColor" />
-          <path d="M76 116C98 122 118 114 128 94C106 90 88 98 76 116Z" fill="currentColor" />
-          <path d="M104 88C124 92 142 82 150 62C128 60 112 70 104 88Z" fill="currentColor" />
-        </svg>
-
-        <!-- Foto do espaço com borda curva (verde + dourado) -->
-        <div class="hero__media">
+      <!-- ============================================= -->
+      <!-- HOME — foto em tela cheia, conteúdo centralizado -->
+      <!-- ============================================= -->
+      <section class="hero2" id="inicio">
+        <div class="hero2__media">
           <img
             src="assets/images/hero.jpg"
             alt="Sala de atendimento do Equilibra Mente Espaço, com sofás claros, almofadas verdes e plantas"
-            class="hero__image"
+            class="hero2__image"
           />
-          <!-- Forma do recorte curvo da foto -->
-          <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
-            <clipPath id="heroClip" clipPathUnits="objectBoundingBox">
-              <path d="M0.17,0 C0.05,0.2 0.005,0.4 0.035,0.6 C0.065,0.78 0.06,0.9 0.03,1 L1,1 L1,0 Z" />
-            </clipPath>
-          </svg>
-          <svg class="hero__curve" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true">
-            <path class="hero__curve-gold" d="M0.17,0 C0.05,0.2 0.005,0.4 0.035,0.6 C0.065,0.78 0.06,0.9 0.03,1" />
-            <path class="hero__curve-green" d="M0.17,0 C0.05,0.2 0.005,0.4 0.035,0.6 C0.065,0.78 0.06,0.9 0.03,1" />
-          </svg>
         </div>
 
-        <div class="container hero__inner">
-          <div class="hero__content">
-            <h1 class="hero__logo">
+        <div class="container hero2__inner">
+          <div class="hero2__content">
+            <h1 class="hero2__logo">
               <img src="assets/logo/logo.png" alt="Equilibra Mente Espaço — Clínica Especialista em Psicologia" />
             </h1>
 
-            <p class="hero__kicker">Clínica Especialista em</p>
-            <p class="hero__title">Psicologia</p>
-            <svg class="hero__swoosh" viewBox="0 0 300 14" fill="none" aria-hidden="true">
-              <path d="M2 11C80 3 200 1 298 6" stroke="url(#goldLine)" stroke-width="3" stroke-linecap="round" />
-              <defs>
-                <linearGradient id="goldLine" x1="0" x2="300" y1="0" y2="0" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#C9A15B" stop-opacity="0.2" />
-                  <stop offset="0.5" stop-color="#B8893E" />
-                  <stop offset="1" stop-color="#C9A15B" stop-opacity="0.2" />
-                </linearGradient>
-              </defs>
-            </svg>
+            <p class="hero2__kicker">Clínica especialista em <em>Psicologia</em></p>
+            <span class="hero2__line" aria-hidden="true"><span></span></span>
 
-            <p class="hero__lead">
-              Cuide da sua saúde mental e conquiste uma vida <mark>mais leve.</mark>
+            <p class="hero2__lead">
+              Cuide da sua saúde mental e conquiste uma vida <em>mais leve</em>.
             </p>
 
-            <ul class="hero__features">
+            <ul class="hero2__modes" aria-label="Formas de atendimento">
               <li>
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 20V17C4.8 15.6 4 13.6 4 11.5C4 7.4 7.4 4 11.5 4C15.6 4 19 7.4 19 11.5V13L20.5 15.5H19V18C19 19.1 18.1 20 17 20H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M11.5 14.5C11.5 14.5 8.5 12.8 8.5 10.7C8.5 9.7 9.3 9 10.2 9C10.8 9 11.2 9.3 11.5 9.7C11.8 9.3 12.2 9 12.8 9C13.7 9 14.5 9.7 14.5 10.7C14.5 12.8 11.5 14.5 11.5 14.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" /></svg>
-                <span>Acolhimento e escuta ativa</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.5C19 14.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6" /></svg>
+                Presencial
               </li>
               <li>
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L19 6V11.5C19 15.8 16.1 19.4 12 21C7.9 19.4 5 15.8 5 11.5V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /><path d="M9 12L11.2 14.2L15.5 9.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                <span>Sigilo e confidencialidade</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.6" /><path d="M8 20H16M12 16V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+                Online
               </li>
               <li>
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="7" r="2.6" stroke="currentColor" stroke-width="1.5" /><circle cx="5.5" cy="9" r="2" stroke="currentColor" stroke-width="1.5" /><circle cx="18.5" cy="9" r="2" stroke="currentColor" stroke-width="1.5" /><path d="M7.5 19C7.5 15.5 9.5 13 12 13C14.5 13 16.5 15.5 16.5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /><path d="M2.5 18C2.5 15.6 3.8 13.8 5.5 13.8M21.5 18C21.5 15.6 20.2 13.8 18.5 13.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
-                <span>Atendimento humanizado</span>
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19C12 19 9 15.5 9 11.5C9 8 12 5 12 5C12 5 15 8 15 11.5C15 15.5 12 19 12 19Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /><path d="M12 19C12 19 6.5 18.5 4.5 14.5C3.3 12.1 3.5 9.5 3.5 9.5C3.5 9.5 6.5 9.6 8.6 11.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 19C12 19 17.5 18.5 19.5 14.5C20.7 12.1 20.5 9.5 20.5 9.5C20.5 9.5 17.5 9.6 15.4 11.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                <span>Bem-estar em primeiro lugar</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.6" /><path d="M3 10H21M7 15H11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+                Particular e convênio
               </li>
             </ul>
 
-            <a
-              href="https://wa.me/5511944751511?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o%20no%20Equilibra%20Mente."
-              target="_blank"
-              rel="noopener"
-              class="btn btn--primary btn--lg hero__cta"
-            >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <a href="https://wa.me/5511944751511?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o%20no%20Equilibra%20Mente." target="_blank" rel="noopener" class="btn btn--primary btn--lg hero2__cta">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6" />
                 <path d="M3 10H21M8 3V7M16 3V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                <path d="M8 14H8.01M12 14H12.01M16 14H16.01M8 17.5H8.01M12 17.5H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
               </svg>
-              Atendimento Particular / Convênio
-              <svg class="hero__cta-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Agendar sessão
             </a>
 
             <!-- Registro profissional (obrigatório) -->
-            <p class="hero__crm">Responsável técnica: Jicileia Oliveira · CRP 06/133381</p>
+            <p class="hero2__crm">Responsável técnica: Jicileia Oliveira · CRP 06/133381</p>
           </div>
+        </div>
+
+        <!-- Faixa de valores, sobre a foto -->
+        <div class="container hero2__strip-wrap">
+          <ul class="hero2__strip">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 20V17C4.8 15.6 4 13.6 4 11.5C4 7.4 7.4 4 11.5 4C15.6 4 19 7.4 19 11.5V13L20.5 15.5H19V18C19 19.1 18.1 20 17 20H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M11.5 14.5C11.5 14.5 8.5 12.8 8.5 10.7C8.5 9.7 9.3 9 10.2 9C10.8 9 11.2 9.3 11.5 9.7C11.8 9.3 12.2 9 12.8 9C13.7 9 14.5 9.7 14.5 10.7C14.5 12.8 11.5 14.5 11.5 14.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" /></svg>
+              <span>Acolhimento e escuta ativa</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L19 6V11.5C19 15.8 16.1 19.4 12 21C7.9 19.4 5 15.8 5 11.5V6L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /><path d="M9 12L11.2 14.2L15.5 9.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <span>Sigilo e confidencialidade</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="7" r="2.6" stroke="currentColor" stroke-width="1.5" /><circle cx="5.5" cy="9" r="2" stroke="currentColor" stroke-width="1.5" /><circle cx="18.5" cy="9" r="2" stroke="currentColor" stroke-width="1.5" /><path d="M7.5 19C7.5 15.5 9.5 13 12 13C14.5 13 16.5 15.5 16.5 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /><path d="M2.5 18C2.5 15.6 3.8 13.8 5.5 13.8M21.5 18C21.5 15.6 20.2 13.8 18.5 13.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+              <span>Atendimento humanizado</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19C12 19 9 15.5 9 11.5C9 8 12 5 12 5C12 5 15 8 15 11.5C15 15.5 12 19 12 19Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /><path d="M12 19C12 19 6.5 18.5 4.5 14.5C3.3 12.1 3.5 9.5 3.5 9.5C3.5 9.5 6.5 9.6 8.6 11.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M12 19C12 19 17.5 18.5 19.5 14.5C20.7 12.1 20.5 9.5 20.5 9.5C20.5 9.5 17.5 9.6 15.4 11.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <span>Bem-estar em primeiro lugar</span>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -292,17 +274,10 @@
                 <h4>Jicileia Oliveira</h4>
                 <span class="about__founder-crp">Psicóloga Clínica | CRP 06/133381</span>
                 <p>
-                  Com mais de 9 anos de experiência clínica, pós-graduada em Neuropsicanálise, atua na
-                  compreensão dos processos emocionais, oferecendo acolhimento e escuta clínica
-                  individualizada.
+                  Com mais de 9 anos de experiência clínica, pós-graduada em Neuropsicanálise e de
+                  abordagem psicanalítica, atua com ansiedade, depressão, luto, transtornos alimentares,
+                  imagem corporal, prevenção do suicídio, conflitos familiares e pacientes oncológicos.
                 </p>
-                <p>
-                  Graduada em Psicologia, com abordagem clínica psicanalítica. Especializações e
-                  aperfeiçoamentos em ansiedade, depressão, prevenção do suicídio, transtornos
-                  alimentares, distorção da imagem corporal, luto, conflitos familiares e
-                  acompanhamento psicológico de pacientes oncológicos.
-                </p>
-                <p>Atende adolescentes, adultos e idosos, nas modalidades presencial e on-line.</p>
               </div>
             </div>
 
