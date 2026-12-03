@@ -489,6 +489,55 @@ body.menu-open { overflow: hidden; }
 .specialties__cta { text-align: center; margin-top: 52px; }
 
 /* -----------------------------------------------------------------
+   NOSSO ESPAÇO — banner com a foto da recepção
+   ----------------------------------------------------------------- */
+.space { padding: 110px 0; background: var(--background); }
+.space__inner { display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; }
+.space__media {
+  margin: 0;
+  grid-column: 1; grid-row: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  box-shadow: var(--shadow-md);
+}
+.space__media img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+.space__card {
+  grid-column: 2; grid-row: 1;
+  position: relative; z-index: 1;
+  margin-left: -90px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 44px 40px;
+  box-shadow: var(--shadow-md);
+}
+.space__card::before {          /* fio dourado no topo do card */
+  content: ''; position: absolute; top: 0; left: 40px; right: 40px; height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.space__card h2 { font-size: clamp(1.7rem, 1.4vw + 1.2rem, 2.4rem); margin-bottom: 16px; }
+.space__card h2 em { font-style: italic; color: var(--primary); }
+.space__card > p { color: var(--text-light); margin-bottom: 18px; }
+.space__list { margin-bottom: 28px; }
+.space__list li { position: relative; padding-left: 26px; margin: 8px 0; color: var(--text); font-size: 0.96rem; }
+.space__list li::before {
+  content: ''; position: absolute; left: 4px; top: 0.55em;
+  width: 8px; height: 8px; transform: rotate(45deg);
+  background: var(--gold);
+}
+
+@media (max-width: 960px) {
+  .space__inner { grid-template-columns: 1fr; }
+  .space__card { grid-column: 1; grid-row: 2; margin: -60px 20px 0; padding: 34px 28px; }
+}
+@media (max-width: 768px) {
+  .space { padding: 72px 0; }
+  .space__card { margin: -40px 10px 0; padding: 28px 22px; }
+  .space__card .btn { width: 100%; }
+}
+
+/* -----------------------------------------------------------------
    10. NOSSA ABORDAGEM
    ----------------------------------------------------------------- */
 .process { background: var(--primary-dark); padding: 110px 0; position: relative; overflow: hidden; }
