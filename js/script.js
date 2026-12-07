@@ -4,7 +4,7 @@
    ================================================================= */
 
 /* Número do WhatsApp usado no formulário (somente dígitos, com 55 + DDD) */
-var WHATSAPP_NUMBER = '5511944751511';
+var WHATSAPP_NUMBER = '5511979691269';
 
 document.addEventListener('DOMContentLoaded', function () {
 
